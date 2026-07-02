@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+}
+
+.container {
+    align-items: center;
+    width: 300px;
+    margin: 50px ;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+h2 {
+    text-align: center;
+}
+
+input, select {
+    width: 100%;
+    padding: 5px;
+}
+
+input[type="radio"] {
+    width: auto;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    width: 80px;
+    margin-top: 10px;
+}

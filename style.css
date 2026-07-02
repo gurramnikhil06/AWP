@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f2f2;
+}
+
+.container {
+    text-align: center;
+    background-color: maroon;
+    color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.main-heading {
+    margin: 0;
+    font-family: 'Times New Roman';
+}
+
+.pages {
+    margin-top: 20px;
+}
+
+.pages a {
+    text-decoration: underline;
+    color: white;
+    border-radius: 8px;
+    margin: 5px;
+    font-family: roboto;
+    display: inline-block;
+}
+
+.pages a:hover {
+    background-color: maroon;
+}
+
+
+.sub{
+    padding: 5px;
+    color:antiquewhite;
+    text-align: center;
+    background-color: maroon;
+    border-radius: 5px;
+    margin-left: 10px;
+    width: 150px;
+    height: 600px;
+}
